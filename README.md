@@ -7,9 +7,9 @@ This role provide a compliance for install update_package_manager_cache on your 
 
 ## Requirements
 
-This role was developed using Ansible 2.12 Backwards compatibility is not guaranteed.
+This role was developed using Ansible 2.19 Backwards compatibility is not guaranteed.
 Use `ansible-galaxy install diodonfrost.update_package_manager_cache` to install the role on your system.
-*   Ansible >= 2.12
+*   Ansible >= 2.19
 
 ## Role Variables
 

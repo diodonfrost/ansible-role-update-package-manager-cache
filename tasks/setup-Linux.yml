@@ -6,11 +6,6 @@
     update_cache: true
   when: ansible_facts['pkg_mgr'] == 'apt'
 
-- name: Linux | Update yum package manager cache
-  ansible.builtin.dnf:
-    update_cache: true
-  when: ansible_facts['pkg_mgr'] == 'yum'
-
 - name: Linux | Update dnf package manager cache
   ansible.builtin.dnf:
     update_cache: true

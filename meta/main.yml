@@ -10,31 +10,31 @@ galaxy_info:
   platforms:
     - name: EL
       versions:
-        - any
+        - all
     - name: Fedora
       versions:
-        - any
+        - all
     - name: Debian
       versions:
-        - any
+        - all
     - name: Ubuntu
       versions:
-        - any
+        - all
     - name: Amazon
       versions:
-        - any
+        - all
     - name: opensuse
       versions:
-        - any
+        - all
     - name: ArchLinux
       versions:
-        - any
+        - all
     - name: Alpine
       versions:
-        - any
+        - all
     - name: Gentoo
       versions:
-        - any
+        - all
 
   galaxy_tags:
     - system

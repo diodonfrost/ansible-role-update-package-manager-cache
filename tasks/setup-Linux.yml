@@ -20,3 +20,9 @@
   community.general.portage:
     sync: true
   when: ansible_facts['pkg_mgr'] == 'portage'
+
+- name: Linux | Update apk package manager cache
+  community.general.apk:
+    update_cache: true
+  changed_when: false
+  when: ansible_facts['pkg_mgr'] == 'apk'

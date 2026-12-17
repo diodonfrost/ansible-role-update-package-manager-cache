@@ -26,3 +26,8 @@
     update_cache: true
   changed_when: false
   when: ansible_facts['pkg_mgr'] == 'apk'
+
+- name: Linux | Update zypper package manager cache
+  community.general.zypper:
+    update_cache: true
+  when: ansible_facts['pkg_mgr'] == 'zypper'
